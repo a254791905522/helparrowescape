@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Arrow Escape</title>
+  <style>
+    :root {
+      --bg: #f5f0e6;
+      --card: rgba(240, 235, 225, 0.96);
+      --text: #2f2924;
+      --muted: #64574b;
+      --accent: #2f8196;
+      --line: #d6ccbc;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Avenir Next", "Helvetica Neue", Arial, sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at 15% 20%, rgba(214, 198, 164, 0.28), transparent 22rem),
+        radial-gradient(circle at 82% 30%, rgba(172, 211, 219, 0.22), transparent 20rem),
+        linear-gradient(180deg, #f7f3ea 0%, var(--bg) 100%);
+    }
+    .wrap {
+      width: min(1040px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 32px 0 56px;
+    }
+    .hero, .card {
+      background: var(--card);
+      border: 1px solid rgba(214, 204, 188, 0.9);
+      border-radius: 28px;
+      box-shadow: 0 20px 44px rgba(121, 106, 86, 0.14);
+    }
+    .hero {
+      padding: 28px;
+      display: grid;
+      gap: 22px;
+    }
+    .eyebrow {
+      margin: 0;
+      text-align: center;
+      letter-spacing: 0.18em;
+      color: #7f6d59;
+      font-size: 0.95rem;
+      font-weight: 700;
+    }
+    h1 {
+      margin: 0;
+      text-align: center;
+      font-size: clamp(2.5rem, 6vw, 4.5rem);
+      line-height: 0.95;
+    }
+    .sub {
+      margin: 0 auto;
+      max-width: 40rem;
+      text-align: center;
+      color: var(--muted);
+      font-size: 1.15rem;
+      line-height: 1.7;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 20px;
+    }
+    .preview {
+      border-radius: 22px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      background: #f8f4ec;
+    }
+    .preview img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    .facts {
+      display: grid;
+      gap: 14px;
+      align-content: start;
+    }
+    .fact {
+      padding: 18px 20px;
+      border-radius: 20px;
+      background: rgba(255, 255, 255, 0.45);
+      border: 1px solid rgba(214, 204, 188, 0.9);
+    }
+    .fact strong {
+      display: block;
+      margin-bottom: 6px;
+      color: var(--accent);
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+    .grid {
+      margin-top: 28px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+    .card {
+      padding: 22px;
+    }
+    h2 {
+      margin: 0 0 14px;
+      font-size: 1.3rem;
+    }
+    ul {
+      margin: 0;
+      padding-left: 18px;
+      color: var(--muted);
+      line-height: 1.7;
+    }
+    .gallery {
+      margin-top: 28px;
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 14px;
+    }
+    .shot {
+      border-radius: 20px;
+      overflow: hidden;
+      background: #f8f4ec;
+      border: 1px solid var(--line);
+      box-shadow: 0 12px 24px rgba(121, 106, 86, 0.12);
+    }
+    .shot img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    footer {
+      margin-top: 28px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    a { color: var(--accent); }
+    @media (max-width: 900px) {
+      .hero-grid, .grid, .gallery { grid-template-columns: 1fr; }
+      .gallery { gap: 18px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="hero">
+      <p class="eyebrow">Single-Player iOS Puzzle Game</p>
+      <h1>Arrow Escape</h1>
+      <p class="sub">Tap only the arrows that can slide out. Clear the board, unlock new stages, and enjoy a calm offline puzzle experience with clean visuals, smooth feedback, and steady difficulty growth.</p>
+
+      <div class="hero-grid">
+        <div class="preview">
+          <img src="./res/IMG_0043.PNG" alt="Arrow Escape gameplay screenshot">
+        </div>
+        <div class="facts">
+          <div class="fact">
+            <strong>50 Levels</strong>
+            Progressive puzzle boards that start simple and become increasingly demanding.
+          </div>
+          <div class="fact">
+            <strong>Offline Play</strong>
+            No account, no online dependency, and no interruptions while you play.
+          </div>
+          <div class="fact">
+            <strong>Mobile First</strong>
+            One-tap interaction, local progress saving, star ratings, and fast restarts.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid">
+      <article class="card">
+        <h2>Core Gameplay</h2>
+        <ul>
+          <li>Study the board and identify which arrows can leave immediately.</li>
+          <li>Each correct move opens new paths and changes the entire puzzle state.</li>
+          <li>Mistakes cost efficiency, so cleaner clears earn better stars.</li>
+        </ul>
+      </article>
+      <article class="card">
+        <h2>What Players Get</h2>
+        <ul>
+          <li>Local save data with unlocked levels and best star records.</li>
+          <li>Separate music and sound effect toggles.</li>
+          <li>Short-session friendly design with quick resume and replay.</li>
+        </ul>
+      </article>
+      <article class="card">
+        <h2>Built For Store Release</h2>
+        <ul>
+          <li>Objective-C + SpriteKit project for iOS 13.0 and later.</li>
+          <li>Portrait-first interface with App Store screenshot exports.</li>
+          <li>Fully offline experience focused on puzzle clarity and polish.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="gallery" aria-label="Gameplay gallery">
+      <figure class="shot"><img src="./res/IMG_0038.PNG" alt="Main menu"></figure>
+      <figure class="shot"><img src="./res/IMG_0042.PNG" alt="Level select"></figure>
+      <figure class="shot"><img src="./res/IMG_0043.PNG" alt="Puzzle board"></figure>
+      <figure class="shot"><img src="./res/IMG_0044.PNG" alt="Gameplay scene"></figure>
+      <figure class="shot"><img src="./res/IMG_0045.PNG" alt="Completion screen"></figure>
+    </section>
+
+    <footer>
+      <p>Need privacy details? Read the <a href="./privacy.html">Privacy Policy</a>.</p>
+    </footer>
+  </main>
+</body>
+</html>
